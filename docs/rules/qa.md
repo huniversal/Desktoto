@@ -51,6 +51,7 @@ GitHub Releases 페이지에는 "Pre-release"로 보인다.
 
 4. **산출물 설치**: 앱을 실행하기 전에 [QA 시나리오](../qa/scenarios.md)의 사전 준비를 마친다. 프리릴리스 페이지에서 `Desktoto.dmg`를 받아 설치한다.
    필요하면 같은 페이지의 `.sha256`과 비교한다(`shasum -a 256 Desktoto.dmg`).
+   Homebrew는 zip으로 설치하므로 `Desktoto-버전.zip`도 받아 확인한다(시나리오 INST-06).
    minor 이상이면 기존 버전 위에 덮어 설치하는 경우를 함께 확인한다.
 
 5. **시나리오 실행**: 시나리오대로 실행하고 항목마다 Pass, Fail, 미검증 중 하나를 기록한다.

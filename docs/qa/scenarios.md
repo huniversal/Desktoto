@@ -11,7 +11,7 @@
 
 ## 사전 준비
 
-- rc 프리릴리스의 `Desktoto.dmg`. minor 이상이면 덮어 설치 확인용으로 직전 정식 버전도 준비한다.
+- rc 프리릴리스의 `Desktoto.dmg`, `Desktoto-버전.zip`, zip의 `.sha256`. minor 이상이면 덮어 설치 확인용으로 직전 정식 버전도 준비한다.
 - 연동 확인용 외부 앱: Claude Code, Codex, Antigravity, iTerm2, Terminal, cmux, VS Code 중 설치된 것. 없는 앱의 항목은 미검증으로 남긴다.
 - 노치 봇 항목은 노치가 있는 Mac이 필요하다.
 - 세션을 만들 때는 내용이 공개되어도 괜찮은 임시 폴더와 짧은 프롬프트를 쓴다.
@@ -27,6 +27,7 @@
 | INST-03 | 설정을 한 번도 저장하지 않은 Mac에서 처음 실행한다 | 표시 위치 상단바, 캐릭터 토토, 색상 흰색, 테마 시스템 설정에 맞춤, Liquid Glass 보통, 표시할 패널 둘 다 켬이고, 시스템 설정의 로그인 항목에 Desktoto가 등록된다 | | `apps/macos/Sources/Preferences/AppSettings.swift`, `apps/macos/Sources/Preferences/LoginItem.swift` |
 | INST-04 | 직전 정식 버전을 쓰다가 rc를 덮어 설치하고 실행한다 | 전에 바꿔 둔 캐릭터, 표시 위치, 테마가 그대로 유지된다 | | `apps/macos/Sources/Preferences/AppSettings.swift` |
 | INST-05 | 우클릭 메뉴에서 `Desktoto 종료`를 누른다 (단축키 ⌘Q) | 앱이 종료되고 상단바 캐릭터가 사라진다 | ✅ | `apps/macos/Sources/Preferences/SettingsMenu.swift` |
+| INST-06 | 같은 프리릴리스에서 받은 zip을 `shasum -a 256 -c Desktoto-버전.zip.sha256`으로 확인하고, 압축을 풀어 나온 앱으로 응용 프로그램의 `Desktoto.app`을 바꿔 실행한다 | 확인 결과가 `OK`이고, Gatekeeper 경고가 뜨면 허용한 뒤 실행되어 상단바에 캐릭터가 보인다 | ✅ | `.github/workflows/release.yml`, `docs/ci.md` 릴리스 |
 
 ## 상단바 캐릭터 (ICON)
 
