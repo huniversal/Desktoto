@@ -15,7 +15,8 @@
 - 연동 확인용 외부 앱: Claude Code, Codex, Antigravity, iTerm2, Terminal, cmux, VS Code 중 설치된 것. 없는 앱의 항목은 미검증으로 남긴다.
 - 노치 봇 항목은 노치가 있는 Mac이 필요하다.
 - 세션을 만들 때는 내용이 공개되어도 괜찮은 임시 폴더와 짧은 프롬프트를 쓴다.
-- 사용자 환경을 바꾸는 항목(CLAUDE, PREF-01)은 실행 전 원래 상태를 적어 둔다.
+- 직전 정식 버전을 포함해 어떤 Desktoto든 실행하기 전에 `~/.claude/settings.json`을 저장소 밖에 복사해 둔다. 첫 실행(INST-02)에서 앱이 이 파일을 바꾼다. QA가 끝나면 Desktoto를 종료하고 이 사본으로 되돌린다. 원래 파일이 없었다면 `Claude 연동`을 꺼서 앱의 훅과 statusLine을 뺀다.
+- 그 밖에 사용자 환경을 바꾸는 항목(PREF-01)은 실행 전 원래 상태를 적어 둔다.
 
 ## 설치와 첫 실행 (INST)
 
@@ -96,7 +97,7 @@
 
 ## Claude Code 연동 (CLAUDE)
 
-`~/.claude/settings.json`을 바꾸는 항목이다. 실행 전에 이 파일을 따로 복사해 두고 끝나면 원래대로 되돌린다.
+`~/.claude/settings.json`을 바꾸는 항목이다. QA가 끝나면 [사전 준비](#사전-준비)에서 복사해 둔 사본으로 되돌린다.
 
 | ID | 절차 | 기대 결과 | smoke | 근거 |
 |---|---|---|---|---|
