@@ -36,6 +36,7 @@ GitHub Releases 페이지에는 "Pre-release"로 보인다.
 2. **rc 태그**: develop의 릴리스 후보 커밋에 rc 태그를 단다. 같은 버전의 첫 후보는 `rc.1`이다.
 
    ```bash
+   git fetch origin
    git tag v0.4.0-rc.1 origin/develop
    git push origin v0.4.0-rc.1
    ```

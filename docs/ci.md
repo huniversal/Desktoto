@@ -100,6 +100,7 @@ sh scripts/install-app.sh
    프리릴리스는 앱의 새 버전 알림(`releases/latest`), 랜딩 페이지 다운로드, Homebrew 갱신에서 모두 제외된다.
 
    ```bash
+   git fetch origin
    git tag v1.0.0-rc.1 origin/develop
    git push origin v1.0.0-rc.1
    ```
