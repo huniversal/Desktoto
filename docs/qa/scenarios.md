@@ -129,12 +129,12 @@
 
 ## 새 버전 알림 (UPD)
 
-rc는 직전 정식 버전보다 새 버전이라 rc 앱에는 안내가 나오지 않는다. 안내가 나오는 경우는 직전 정식 버전 앱으로 확인한다.
+rc 앱의 버전은 릴리스할 버전과 같아 안내가 나오지 않는다. 안내가 나오는 경우는 rc 태그의 코드를 낮은 버전 번호로 로컬 빌드해 확인한다.
 
 | ID | 절차 | 기대 결과 | smoke | 근거 |
 |---|---|---|---|---|
 | UPD-01 | rc 앱에서 우클릭 메뉴를 연다 | 맨 위에 새 버전 안내 항목이 없다 | | `apps/macos/Sources/Preferences/SettingsMenu.swift`, `apps/macos/Sources/UpdateCheck/ReleaseFetcher.swift` |
-| UPD-02 | 직전 정식 버전 앱이 현재 최신 정식 릴리스보다 낮을 때 우클릭 메뉴를 연다 | 맨 위에 `새 버전이 있어요 (v버전)`이 보이고, Homebrew로 설치했으면 뒤에 `brew upgrade --cask desktoto`가 붙는다. 누르면 릴리스 페이지가 열린다 | | `apps/macos/Sources/UpdateCheck/UpdateNoticeText.swift`, `docs/tasks/24/spec.md` AC-5 |
+| UPD-02 | 실행 중인 Desktoto를 종료하고, rc 태그를 체크아웃한 저장소의 `apps/macos`에서 `VERSION=0.0.1 sh scripts/build-app.sh`로 만든 `build/Desktoto.app`을 실행해 우클릭 메뉴를 연다 | 맨 위에 `새 버전이 있어요 (v현재 최신 정식 버전)`이 보이고, Homebrew로 Desktoto를 설치한 Mac이면 뒤에 `brew upgrade --cask desktoto`가 붙는다. 누르면 릴리스 페이지가 열린다 | | `apps/macos/Sources/Desktoto/UpdateMonitor.swift`, `apps/macos/Sources/UpdateCheck/UpdateNoticeText.swift`, `docs/tasks/24/spec.md` AC-5 |
 | UPD-03 | `업데이트 확인`을 끄고 다시 켠다 | 끄면 안내 항목이 사라지고, 체크 상태가 다시 켜도 유지된다 | | `docs/tasks/24/spec.md` AC-6 |
 | UPD-04 | 네트워크를 끈 채 앱을 실행한다 | 오류 창 없이 실행되고 안내 항목이 없다 | | `docs/tasks/24/spec.md` AC-4 |
 
